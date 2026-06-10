@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sudu 💖</title><style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1d2b64, #f8cdda);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+/* Envelope */
+.envelope {
+  width: 260px;
+  height: 180px;
+  background: #ff6f91;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  cursor: pointer;
+}
+
+/* Text on envelope */
+.envelopeText {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Letter */
+.letter {
+  display: none;
+  margin-top: 20px;
+  background: white;
+  color: #333;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Show letter */
+.show .letter {
+  display: block;
+}
+</style></head><body><div class="envelope" onclick="openLetter()" id="env">  <div class="envelopeText">
+    A virtual letter for you 😙
+  </div>  <div class="letter">
+    <p>
+    <b>Happy Birthday Sudu 💖🎂</b><br><br>
+    This is not just a letter… it’s a little piece of my heart 😌✨<br>
+    You annoy me, you make me smile, and somehow…<br>
+    you became my favorite person 💕
+    </p>
+  </div></div><script>
+function openLetter() {
+  document.getElementById("env").classList.add("show");
+}
+</script></body>
+</html>
